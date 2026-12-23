@@ -22,7 +22,7 @@ export const chapitre6 = {
 
                 <p>Finalement, nous nous glissions également sous la table de billard.</p>
 
-                <p>— Quelque me dérange, grimaça Nino.<br>
+                <p>— Quelque chose me dérange, grimaça Nino.<br>
                 — Moi aussi je l'ai senti, répondit Dino.</p>
 
                 <p>Nous échangions un regard suspicieux avec Chipie. Dino reprit :</p>

@@ -14,7 +14,7 @@ export const chapitre7 = {
 
                 <p>— C'est ma tournée, sex on the beach pour tout le monde !</p>
 
-                <p>Les regards se firent plus durs alors que je versai 4 cl de vodka dans chaque verre, cherchant du regard la crème d'orange.</p>
+                <p>Les regards se firent plus durs alors que je versai quatre centilitres de vodka dans chaque verre, cherchant du regard la crème d'orange.</p>
 
                 <p>Quatre gorilles interrompirent leur mélopée et se levèrent dans ma direction. Avec un peu de chance ils allaient juste accepter un verre, non ?</p>
 
@@ -22,7 +22,7 @@ export const chapitre7 = {
 
                 <p>Un gros-bras s'effondra sur le sol, immobile.</p>
 
-                <p>Dino se tient fièrement debout sur la table de billard, queue de billard à la main, une deuxième bille en place devant lui, prête à partir.</p>
+                <p>Dino se tenait fièrement debout sur la table de billard, queue de billard à la main, une deuxième bille en place devant lui, prête à partir.</p>
 
                 <p><strong>BAM.</strong></p>
 

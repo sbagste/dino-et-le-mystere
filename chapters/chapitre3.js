@@ -1,6 +1,6 @@
 export const chapitre3 = {
     title: "Chapitre 3",
-    content: `<p>Nous voilà donc après avoir traversé la moitié du pays à Mozoham, ville où le Professeur enseigne à l'université. D'après le secrétariat, le Professeur devait donner cours au matin mais ne s'est pas présenté. Personne n'a réussi à le joindre.</p>
+    content: `<p>Nous voilà donc après avoir traversé la moitié du pays à Mozoham, ville où le Professeur enseignait à l'université. D'après le secrétariat, le Professeur devait donner cours au matin mais ne s'était pas présenté. Personne n'avait réussi à le joindre.</p>
 
                 <p>Vous avez dit inquiétant ?</p>
 

@@ -8,7 +8,7 @@ export const chapitre5 = {
 
                 <p>— Je vais m'approcher essayer d'entendre ce que ça raconte, me murmura Dino.<br>
                 — D'accord, fais attention à toi.<br>
-                — Fais attention à toi, ouais.</p>
+                — Fais attention à toi, toi, ouais.</p>
 
                 <p>Ouais. Du haut de mon mètre quatre-vingt j'étais en meilleure posture pour me défendre, moi. Mais soit, inutile de le contredire.</p>
 

@@ -4,7 +4,7 @@ export const chapitre4 = {
                 — Pas d'après les horaires indiqués ici.<br>
                 — Je n'aime pas ça.</p>
 
-                <p>Bien sûr, n'importe qui aurait tourné les talons. C'était mal connaître Dino. D'un geste lent mais assuré, ce petit animal haut d'à peine un pied de haut poussait la porte, bien moins solidement fermée que l'écriteau laissé supposer.</p>
+                <p>Bien sûr, n'importe qui aurait tourné les talons. C'était mal connaître Dino. D'un geste lent mais assuré, ce petit animal haut d'à peine un pied poussait la porte, bien moins solidement fermée que l'écriteau ne laissait supposer.</p>
 
                 <p>— Étrange, commenta-t-il simplement.<br>
                 — Tu es sûr de vouloir entrer ? murmurai-je.<br>
@@ -34,7 +34,7 @@ export const chapitre4 = {
 
                 <p>Il fallut quelques minutes pour éclaircir le malentendu. Chipie était effectivement une cliente venue rendre un livre prêté par le libraire. Surprise par la fermeture exceptionnelle de la librairie, elle avait tout de même remarqué que la porte était entrouverte. Et nous étions ensuite arrivés, Dino et moi.</p>
 
-                <p>Dino qui faisait pendant ce temps ample connaissance avec Nino qui lui aussi pensait être le seul représentant de son espèce.</p>
+                <p>Dino faisait pendant ce temps ample connaissance avec Nino qui lui aussi pensait être le seul représentant de son espèce.</p>
 
                 <p>— Ce n'est pas pour vous bousculer, fis-je remarquer, mais peut-être devrions-nous éviter de traîner ici ?<br>
                 — Mais qu'est-ce qui est arrivé au libraire alors ? demanda Chipie, et à votre Professeur ?<br>
