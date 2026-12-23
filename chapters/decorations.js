@@ -327,6 +327,92 @@ export function getBilliardBallSVG() {
             </svg>`;
 }
 
+export function getOpeningBookSVG() {
+    return `<svg class="floating-book" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="bookSpineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#8b0000; stop-opacity:1"/>
+                        <stop offset="50%" style="stop-color:#a52a2a; stop-opacity:1"/>
+                        <stop offset="100%" style="stop-color:#8b0000; stop-opacity:1"/>
+                    </linearGradient>
+                    <filter id="bookGlow">
+                        <feGaussianBlur in="SourceGraphic" stdDeviation="1.5"/>
+                    </filter>
+                </defs>
+                
+                <!-- Ombre portée -->
+                <ellipse cx="100" cy="250" rx="45" ry="10" fill="#000" opacity="0.2"/>
+                
+                <!-- Livre fermé/ouvert (groupe avec animation) -->
+                <g class="book-container">
+                    <!-- Dos du livre (au centre) -->
+                    <rect x="95" y="80" width="10" height="140" fill="#6b0000" stroke="#4a0000" stroke-width="1"/>
+                    
+                    <!-- Page gauche -->
+                    <g class="page-left">
+                        <path d="M 95 80 L 50 80 L 48 90 L 50 220 L 95 220 Z" fill="#f5f1de" stroke="#8b7355" stroke-width="1.5"/>
+                        <!-- Lignes d'écriture mystérieuse -->
+                        <line x1="55" y1="100" x2="85" y2="100" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="110" x2="85" y2="110" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="120" x2="85" y2="120" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="140" x2="80" y2="140" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="150" x2="85" y2="150" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="170" x2="85" y2="170" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="180" x2="80" y2="180" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="55" y1="200" x2="85" y2="200" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                    </g>
+                    
+                    <!-- Page droite -->
+                    <g class="page-right">
+                        <path d="M 105 80 L 150 80 L 152 90 L 150 220 L 105 220 Z" fill="#f5f1de" stroke="#8b7355" stroke-width="1.5"/>
+                        <!-- Lignes d'écriture mystérieuse -->
+                        <line x1="115" y1="100" x2="145" y2="100" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="110" x2="145" y2="110" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="120" x2="145" y2="120" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="140" x2="140" y2="140" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="150" x2="145" y2="150" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="170" x2="145" y2="170" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="180" x2="140" y2="180" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                        <line x1="115" y1="200" x2="145" y2="200" stroke="#333" stroke-width="0.5" opacity="0.6"/>
+                    </g>
+                    
+                    <!-- Couverture du livre (étui externe) -->
+                    <g class="book-cover">
+                        <rect x="48" y="78" width="104" height="144" fill="#8b0000" stroke="#4a0000" stroke-width="2" rx="2"/>
+                        <!-- Titre mystérieux -->
+                        <text x="100" y="130" font-size="10" font-weight="bold" fill="#d4af37" text-anchor="middle" opacity="0.9">SNARGAVUTZ</text>
+                        <!-- Symbole mystique -->
+                        <circle cx="100" cy="155" r="8" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.7"/>
+                        <line x1="100" y1="147" x2="100" y2="163" stroke="#d4af37" stroke-width="1" opacity="0.7"/>
+                        <line x1="92" y1="155" x2="108" y2="155" stroke="#d4af37" stroke-width="1" opacity="0.7"/>
+                    </g>
+                    
+                    <!-- Lueur mystérieuse autour du livre -->
+                    <circle cx="100" cy="150" r="62" fill="#9966cc" opacity="0.08" filter="url(#bookGlow)"/>
+                </g>
+                
+                <!-- Particules de magie qui s'échappent -->
+                <g class="magic-sparkles" opacity="0.6">
+                    <circle cx="60" cy="140" r="2" fill="#9966cc" opacity="0.3">
+                        <animate attributeName="cy" from="140" to="80" dur="1.5s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" from="0.6" to="0" dur="1.5s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="140" cy="140" r="2" fill="#9966cc" opacity="0.3">
+                        <animate attributeName="cy" from="140" to="80" dur="1.5s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" from="0.6" to="0" dur="1.5s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="80" cy="150" r="1.5" fill="#d4af37" opacity="0.4">
+                        <animate attributeName="cy" from="150" to="90" dur="2s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" from="0.6" to="0" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="120" cy="150" r="1.5" fill="#d4af37" opacity="0.4">
+                        <animate attributeName="cy" from="150" to="90" dur="2s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" from="0.6" to="0" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+                </g>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
@@ -342,6 +428,8 @@ export function getDecorationSVG(type) {
         return getBraveDinoSVG();
     } else if (type === 'rolling-ball') {
         return getBilliardBallSVG();
+    } else if (type === 'opening-book') {
+        return getOpeningBookSVG();
     }
     return '';
 }

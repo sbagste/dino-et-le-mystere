@@ -427,6 +427,85 @@ body::before {
     }
 }
 
+/* Livre qui s'ouvre et pulse */
+.floating-book {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-book 3s ease-in-out infinite;
+    filter: drop-shadow(0 10px 25px rgba(139, 0, 0, 0.3));
+}
+
+@keyframes float-book {
+    0%, 100% {
+        transform: translateY(0px) rotateZ(-3deg);
+    }
+    50% {
+        transform: translateY(-20px) rotateZ(3deg);
+    }
+}
+
+/* Pages qui s'ouvrent et se ferment */
+.book-container {
+    animation: book-open-close 2.5s ease-in-out infinite;
+}
+
+@keyframes book-open-close {
+    0%, 100% {
+        transform: rotateY(0deg);
+    }
+    50% {
+        transform: rotateY(15deg);
+    }
+}
+
+/* Page gauche qui se soulève */
+.page-left {
+    animation: page-flap-left 2.5s ease-in-out infinite;
+    transform-origin: 95px 150px;
+}
+
+@keyframes page-flap-left {
+    0%, 100% {
+        transform: rotateZ(0deg);
+    }
+    50% {
+        transform: rotateZ(-12deg);
+    }
+}
+
+/* Page droite qui se soulève */
+.page-right {
+    animation: page-flap-right 2.5s ease-in-out infinite;
+    transform-origin: 105px 150px;
+}
+
+@keyframes page-flap-right {
+    0%, 100% {
+        transform: rotateZ(0deg);
+    }
+    50% {
+        transform: rotateZ(12deg);
+    }
+}
+
+/* Couverture du livre */
+.book-cover {
+    animation: cover-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes cover-pulse {
+    0%, 100% {
+        fill: #8b0000;
+        filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+    }
+    50% {
+        fill: #a52a2a;
+        filter: drop-shadow(0 4px 12px rgba(153, 102, 204, 0.4));
+    }
+}
+
 /* Animation des flammes */
 .flame {
     animation: flame-flicker 2s ease-in-out infinite;
