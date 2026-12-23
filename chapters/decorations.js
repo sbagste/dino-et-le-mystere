@@ -276,6 +276,57 @@ export function getBraveDinoSVG() {
             </svg>`;
 }
 
+export function getBilliardBallSVG() {
+    return `<svg class="floating-ball" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="ballGradient" cx="35%" cy="35%">
+                        <stop offset="0%" style="stop-color:#ffffff; stop-opacity:0.8"/>
+                        <stop offset="50%" style="stop-color:#1a1a1a; stop-opacity:1"/>
+                        <stop offset="100%" style="stop-color:#000000; stop-opacity:1"/>
+                    </radialGradient>
+                    <filter id="ballShadow">
+                        <feGaussianBlur in="SourceGraphic" stdDeviation="2"/>
+                    </filter>
+                </defs>
+                
+                <!-- Ombre portée sous la bille -->
+                <ellipse cx="100" cy="250" rx="40" ry="8" fill="#000" opacity="0.25"/>
+                
+                <!-- Table de billard (rectangle vert) -->
+                <rect x="30" y="180" width="140" height="8" fill="#165d44" stroke="#0f4c35" stroke-width="1" rx="2"/>
+                
+                <!-- Bille roulante (groupe avec animation) -->
+                <g class="rolling-ball">
+                    <!-- Corps principal de la bille -->
+                    <circle cx="100" cy="120" r="30" fill="url(#ballGradient)" filter="url(#ballShadow)"/>
+                    
+                    <!-- Bande numérotée (numéro 8) -->
+                    <circle cx="100" cy="120" r="26" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.3"/>
+                    
+                    <!-- Numéro 8 blanc sur bande noire -->
+                    <circle cx="100" cy="120" r="12" fill="#000000"/>
+                    <text x="100" y="128" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle" font-family="Arial">8</text>
+                    
+                    <!-- Reflet brillant principal -->
+                    <ellipse cx="85" cy="100" rx="12" ry="8" fill="#ffffff" opacity="0.6"/>
+                    
+                    <!-- Petit reflet secondaire pour plus de brillance -->
+                    <circle cx="92" cy="105" r="4" fill="#ffffff" opacity="0.4"/>
+                </g>
+                
+                <!-- Traces de roulement sous la bille -->
+                <g class="rolling-traces" opacity="0.4">
+                    <line x1="40" y1="183" x2="90" y2="183" stroke="#999999" stroke-width="1" stroke-dasharray="3,3"/>
+                </g>
+                
+                <!-- Queueue de billard légèrement visible -->
+                <g opacity="0.3">
+                    <rect x="5" y="150" width="8" height="50" fill="#8b4513" stroke="#654321" stroke-width="1" rx="4"/>
+                    <circle cx="9" cy="145" r="5" fill="#e8d4b0" stroke="#d4a574" stroke-width="1"/>
+                </g>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
@@ -289,6 +340,8 @@ export function getDecorationSVG(type) {
         return getCultistSVG();
     } else if (type === 'brave-dino') {
         return getBraveDinoSVG();
+    } else if (type === 'rolling-ball') {
+        return getBilliardBallSVG();
     }
     return '';
 }

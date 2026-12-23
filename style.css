@@ -370,6 +370,63 @@ body::before {
     }
 }
 
+/* Bille de billard qui roule */
+.floating-ball {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-ball 4s ease-in-out infinite;
+    filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.4));
+}
+
+@keyframes float-ball {
+    0% {
+        transform: translateX(-60px) translateY(0px);
+    }
+    50% {
+        transform: translateX(0px) translateY(-15px);
+    }
+    100% {
+        transform: translateX(60px) translateY(0px);
+    }
+}
+
+/* Rotation de la bille qui roule */
+.rolling-ball {
+    animation: ball-rotate 2s linear infinite;
+    transform-origin: 100px 120px;
+}
+
+@keyframes ball-rotate {
+    0% {
+        transform: rotateX(0deg);
+    }
+    100% {
+        transform: rotateX(360deg);
+    }
+}
+
+/* Traces de roulement qui s'allongent */
+.rolling-traces {
+    animation: rolling-line-stretch 4s ease-in-out infinite;
+}
+
+@keyframes rolling-line-stretch {
+    0% {
+        stroke-dasharray: 0, 50;
+        opacity: 0.2;
+    }
+    50% {
+        stroke-dasharray: 40, 10;
+        opacity: 0.4;
+    }
+    100% {
+        stroke-dasharray: 0, 50;
+        opacity: 0.2;
+    }
+}
+
 /* Animation des flammes */
 .flame {
     animation: flame-flicker 2s ease-in-out infinite;
