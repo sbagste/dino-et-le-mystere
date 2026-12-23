@@ -6,9 +6,10 @@ import { chapitre5 } from './chapters/chapitre5.js';
 import { chapitre6 } from './chapters/chapitre6.js';
 import { chapitre7 } from './chapters/chapitre7.js';
 import { chapitre8 } from './chapters/chapitre8.js';
+import { epilogue } from './chapters/epilogue.js';
 import { getDecorationSVG } from './chapters/decorations.js';
 
-const chapters = [chapitre1, chapitre2, chapitre3, chapitre4, chapitre5, chapitre6, chapitre7, chapitre8];
+const chapters = [chapitre1, chapitre2, chapitre3, chapitre4, chapitre5, chapitre6, chapitre7, chapitre8, epilogue];
 
 let currentChapter = 1;
 const totalChapters = chapters.length;

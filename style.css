@@ -506,6 +506,59 @@ body::before {
     }
 }
 
+/* Petite voiture qui roule */
+.floating-car {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-car 3.5s ease-in-out infinite;
+    filter: drop-shadow(0 10px 20px rgba(204, 0, 0, 0.3));
+}
+
+@keyframes float-car {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Rotation des roues gauche et droite */
+.wheel-left {
+    animation: wheel-spin 1s linear infinite;
+}
+
+.wheel-right {
+    animation: wheel-spin 1s linear infinite;
+}
+
+@keyframes wheel-spin {
+    0% {
+        transform: translate(70px, 185px) rotateZ(0deg);
+    }
+    100% {
+        transform: translate(70px, 185px) rotateZ(360deg);
+    }
+}
+
+/* Nuage de poussière qui s'allonge */
+.speed-dust {
+    animation: dust-trail 3.5s ease-in-out infinite;
+}
+
+@keyframes dust-trail {
+    0%, 100% {
+        opacity: 0.1;
+        transform: translateX(0px);
+    }
+    50% {
+        opacity: 0.4;
+        transform: translateX(-20px);
+    }
+}
+
 /* Animation des flammes */
 .flame {
     animation: flame-flicker 2s ease-in-out infinite;

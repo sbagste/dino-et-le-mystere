@@ -413,6 +413,86 @@ export function getOpeningBookSVG() {
             </svg>`;
 }
 
+export function getRollingCarSVG() {
+    return `<svg class="floating-car" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="carPaint" cx="30%" cy="30%">
+                        <stop offset="0%" style="stop-color:#ff4444; stop-opacity:1"/>
+                        <stop offset="100%" style="stop-color:#cc0000; stop-opacity:1"/>
+                    </radialGradient>
+                    <filter id="carShadow">
+                        <feGaussianBlur in="SourceGraphic" stdDeviation="2"/>
+                    </filter>
+                </defs>
+                
+                <!-- Route grise -->
+                <rect x="0" y="200" width="200" height="40" fill="#888888" stroke="#666" stroke-width="1"/>
+                <!-- Marquage routier pointillé -->
+                <line x1="0" y1="220" x2="200" y2="220" stroke="#ffff00" stroke-width="2" stroke-dasharray="10,10"/>
+                
+                <!-- Ombre portée de la voiture -->
+                <ellipse cx="100" cy="215" rx="35" ry="8" fill="#000" opacity="0.2"/>
+                
+                <!-- Voiture (groupe avec animation) -->
+                <g class="car-body">
+                    <!-- Chassis de la voiture -->
+                    <rect x="40" y="140" width="120" height="35" rx="8" fill="url(#carPaint)" filter="url(#carShadow)" stroke="#8b0000" stroke-width="1.5"/>
+                    
+                    <!-- Pare-brise avant (fenêtre supérieure) -->
+                    <path d="M 60 140 L 90 120 L 100 120 L 90 140 Z" fill="#87ceeb" stroke="#4a7a99" stroke-width="1" opacity="0.7"/>
+                    
+                    <!-- Pare-brise arrière -->
+                    <path d="M 100 120 L 110 120 L 140 140 L 130 140 Z" fill="#87ceeb" stroke="#4a7a99" stroke-width="1" opacity="0.6"/>
+                    
+                    <!-- Fenêtre latérale -->
+                    <ellipse cx="85" cy="135" rx="12" ry="8" fill="#87ceeb" stroke="#4a7a99" stroke-width="0.8" opacity="0.6"/>
+                    <ellipse cx="115" cy="135" rx="12" ry="8" fill="#87ceeb" stroke="#4a7a99" stroke-width="0.8" opacity="0.6"/>
+                    
+                    <!-- Phare avant -->
+                    <circle cx="45" cy="145" r="4" fill="#ffff99" stroke="#ffcc00" stroke-width="1" opacity="0.8"/>
+                    
+                    <!-- Feu arrière -->
+                    <circle cx="155" cy="145" r="4" fill="#ff6666" stroke="#cc0000" stroke-width="1" opacity="0.7"/>
+                    
+                    <!-- Pare-chocs avant -->
+                    <rect x="38" y="168" width="10" height="6" fill="#333" stroke="#000" stroke-width="0.5" rx="1"/>
+                    
+                    <!-- Pare-chocs arrière -->
+                    <rect x="152" y="168" width="10" height="6" fill="#333" stroke="#000" stroke-width="0.5" rx="1"/>
+                    
+                    <!-- Poignée de porte -->
+                    <rect x="100" y="142" width="6" height="4" fill="#222" rx="1"/>
+                </g>
+                
+                <!-- Roue gauche (groupe avec animation de rotation) -->
+                <g class="wheel-left" transform="translate(70, 185)">
+                    <circle cx="0" cy="0" r="12" fill="#333" stroke="#111" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="8" fill="#444"/>
+                    <!-- Enjoliveur -->
+                    <circle cx="0" cy="0" r="6" fill="none" stroke="#888" stroke-width="1"/>
+                    <line x1="-6" y1="0" x2="6" y2="0" stroke="#888" stroke-width="0.8"/>
+                    <line x1="0" y1="-6" x2="0" y2="6" stroke="#888" stroke-width="0.8"/>
+                </g>
+                
+                <!-- Roue droite (groupe avec animation de rotation) -->
+                <g class="wheel-right" transform="translate(130, 185)">
+                    <circle cx="0" cy="0" r="12" fill="#333" stroke="#111" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="8" fill="#444"/>
+                    <!-- Enjoliveur -->
+                    <circle cx="0" cy="0" r="6" fill="none" stroke="#888" stroke-width="1"/>
+                    <line x1="-6" y1="0" x2="6" y2="0" stroke="#888" stroke-width="0.8"/>
+                    <line x1="0" y1="-6" x2="0" y2="6" stroke="#888" stroke-width="0.8"/>
+                </g>
+                
+                <!-- Nuage de poussière/vitesse -->
+                <g class="speed-dust" opacity="0.3">
+                    <circle cx="30" cy="175" r="4" fill="#999"/>
+                    <circle cx="20" cy="180" r="3" fill="#999"/>
+                    <circle cx="25" cy="185" r="2.5" fill="#999"/>
+                </g>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
@@ -430,6 +510,8 @@ export function getDecorationSVG(type) {
         return getBilliardBallSVG();
     } else if (type === 'opening-book') {
         return getOpeningBookSVG();
+    } else if (type === 'rolling-car') {
+        return getRollingCarSVG();
     }
     return '';
 }
