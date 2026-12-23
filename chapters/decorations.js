@@ -52,11 +52,50 @@ export function getPipeSVG() {
             </svg>`;
 }
 
+export function getLetterSVG() {
+    return `<svg class="floating-letter" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Enveloppe (arrière) -->
+                <rect x="30" y="140" width="140" height="90" rx="2" fill="#f5e6d3" stroke="#c4a780" stroke-width="2"/>
+                
+                <!-- Rabat de l'enveloppe -->
+                <path d="M 30 140 L 100 90 L 170 140" fill="none" stroke="#c4a780" stroke-width="2" stroke-linejoin="round"/>
+                
+                <!-- Ligne centrale du rabat -->
+                <line x1="30" y1="140" x2="170" y2="140" stroke="#d4b896" stroke-width="1" opacity="0.6"/>
+                
+                <!-- Sceau/cachet rouge -->
+                <circle cx="150" cy="155" r="8" fill="#dc2626" opacity="0.8"/>
+                <circle cx="150" cy="155" r="6" fill="none" stroke="#991b1b" stroke-width="1"/>
+                <text x="150" y="159" font-size="10" fill="#fff" text-anchor="middle" font-weight="bold">S</text>
+                
+                <!-- Lettre qui sort (en haut) -->
+                <g class="letter-pop">
+                    <rect x="40" y="60" width="120" height="85" rx="1" fill="#f0ebe0" stroke="#a39275" stroke-width="1.5"/>
+                    
+                    <!-- Lignes d'écriture -->
+                    <line x1="50" y1="75" x2="150" y2="75" stroke="#4b3621" stroke-width="0.8" opacity="0.6"/>
+                    <line x1="50" y1="85" x2="140" y2="85" stroke="#4b3621" stroke-width="0.8" opacity="0.6"/>
+                    <line x1="50" y1="95" x2="145" y2="95" stroke="#4b3621" stroke-width="0.8" opacity="0.6"/>
+                    <line x1="50" y1="105" x2="130" y2="105" stroke="#4b3621" stroke-width="0.8" opacity="0.6"/>
+                    <line x1="50" y1="115" x2="135" y2="115" stroke="#4b3621" stroke-width="0.8" opacity="0.6"/>
+                    <line x1="50" y1="125" x2="140" y2="125" stroke="#4b3621" stroke-width="0.8" opacity="0.6"/>
+                    
+                    <!-- En-tête mystérieux -->
+                    <text x="100" y="70" font-size="8" fill="#8b6f47" text-anchor="middle" font-weight="bold" opacity="0.7">J.-P. Juraski</text>
+                </g>
+                
+                <!-- Ombre portée pour le relief -->
+                <ellipse cx="100" cy="230" rx="70" ry="8" fill="#000" opacity="0.15"/>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
     } else if (type === 'pipe') {
         return getPipeSVG();
+    } else if (type === 'letter') {
+        return getLetterSVG();
     }
     return '';
 }
