@@ -141,6 +141,58 @@ body::before {
     }
 }
 
+/* Pipe flottante et mystérieuse */
+.floating-pipe {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-pipe 5s ease-in-out infinite;
+    filter: drop-shadow(0 10px 30px rgba(239, 68, 68, 0.3));
+}
+
+@keyframes float-pipe {
+    0%, 100% {
+        transform: translateY(0px) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(3deg);
+    }
+}
+
+/* Animation des flammes */
+.flame {
+    animation: flame-flicker 2s ease-in-out infinite;
+    transform-origin: center bottom;
+}
+
+.flame-2 {
+    animation-delay: 0.3s;
+}
+
+.flame-3 {
+    animation-delay: 0.6s;
+}
+
+@keyframes flame-flicker {
+    0%, 100% {
+        opacity: 0.4;
+        transform: scaleY(1) scaleX(1);
+    }
+    25% {
+        opacity: 0.6;
+        transform: scaleY(1.1) scaleX(0.95);
+    }
+    50% {
+        opacity: 0.3;
+        transform: scaleY(0.9) scaleX(1.05);
+    }
+    75% {
+        opacity: 0.7;
+        transform: scaleY(1.15) scaleX(0.9);
+    }
+}
+
 /* Animation de la vapeur */
 .steam {
     animation: steam-rise 3s ease-in infinite;

@@ -10,61 +10,19 @@
     <div class="header">
         <div class="title-section">
             <h1 class="title">🦕 Dino et le Mystère du Snargavutz</h1>
+            <p class="chapter-title" id="chapterTitle">Chapitre 1</p>
         </div>
     </div>
 
     <div class="container">
         <div class="content-wrapper">
             <div class="content" id="chapterContent">
-                <p>— SNARGAVUTZ ! HA !</p>
-
-                <p>J'avais l'habitude de ces étranges exclamations, mais celle-ci brisa immédiatement ma concentration. Dino s'était redressé, son plaid sur ses genoux, et se grattait la tête.</p>
-
-                <p>— Encore un cauchemar ?<br>
-                — Oulala, je crois oui.<br>
-                — Aucun souvenir ?<br>
-                — Non, toujours rien.</p>
-
-                <p>Dino regardait dans le vide, l'air confus. Les cauchemars se faisaient plus nombreux ces derniers jours, et je ne savais plus comment l'aider.</p>
-
-                <p>— Tu as eu des nouvelles du Professeur ? Lui demandais-je.</p>
-
-                <p>Le Professeur était un chercheur en linguistique ancienne que Dino avait contacté. Ils échangeaient ensemble depuis quelques semaines. C'était un personnage étrange et fantasque, qui ne communiquait que par courrier. Dino pensait que le Professeur allait pouvoir lui apporter des réponses.</p>
-
-                <p>— Il devait m'envoyer un livre. Il arrivera sûrement demain.</p>
-
-                <p>Je fronçai les sourcils, soucieux.</p>
-
-                <p>— Je suis au bureau demain, cela va aller ?<br>
-                — Oui, t'inquiète pas pour moi. T'as fait du café ?</p>
-
-                <p>Je retrouvai mon sourire.</p>
-
-                <p>— J'y vais de ce pas.</p>
+                <!-- Le contenu sera injecté par app.js -->
             </div>
         </div>
 
         <div class="decoration-wrapper">
-            <svg class="floating-coffee" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
-                <!-- Tasse body -->
-                <ellipse cx="100" cy="150" rx="50" ry="10" fill="none" stroke="#c084fc" stroke-width="2.5"/>
-                <path d="M 50 150 Q 50 180 55 210 Q 55 220 65 220 L 135 220 Q 145 220 145 210 Q 150 180 150 150" fill="none" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                
-                <!-- Anse kawaii -->
-                <path d="M 150 170 Q 180 170 185 190 Q 185 210 150 210" fill="none" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                
-                <!-- Petit cœur sur la tasse -->
-                <path d="M 100 165 L 103 170 L 100 173 L 97 170 Z" fill="#ec489b" opacity="0.8"/>
-                
-                <!-- Vapeur flottante 1 -->
-                <path class="steam" d="M 70 130 Q 68 110 70 85" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
-                
-                <!-- Vapeur flottante 2 -->
-                <path class="steam steam-2" d="M 100 125 Q 98 100 102 70" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
-                
-                <!-- Vapeur flottante 3 -->
-                <path class="steam steam-3" d="M 130 130 Q 132 110 130 85" fill="none" stroke="#ec489b" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
-            </svg>
+            <!-- Les décorations seront injectées par app.js -->
         </div>
     </div>
 
@@ -73,48 +31,6 @@
         <button class="nav-arrow nav-arrow-right" id="nextBtn" onclick="nextChapter()" aria-label="Chapitre suivant">→</button>
     </div>
 
-    <script>
-        let currentChapter = 1;
-        const totalChapters = 1; // À mettre à jour quand vous ajouterez des chapitres
-
-        // Les chapitres seront stockés ici
-        const chapters = [
-            {
-                title: "Chapitre 1",
-                content: document.getElementById('chapterContent').innerHTML
-            }
-        ];
-
-        function updateDisplay() {
-            document.getElementById('chapterContent').innerHTML = chapters[currentChapter - 1].content;
-
-            // Désactiver les boutons au début et à la fin
-            document.getElementById('prevBtn').disabled = currentChapter === 1;
-            document.getElementById('nextBtn').disabled = currentChapter === totalChapters;
-        }
-
-        function nextChapter() {
-            if (currentChapter < totalChapters) {
-                currentChapter++;
-                updateDisplay();
-            }
-        }
-
-        function previousChapter() {
-            if (currentChapter > 1) {
-                currentChapter--;
-                updateDisplay();
-            }
-        }
-
-        // Initialiser l'affichage
-        updateDisplay();
-
-        // Navigation au clavier
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'ArrowRight') nextChapter();
-            if (e.key === 'ArrowLeft') previousChapter();
-        });
-    </script>
+    <script type="module" src="app.js"></script>
 </body>
 </html>
