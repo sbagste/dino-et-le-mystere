@@ -132,6 +132,71 @@ export function getMatchboxSVG() {
             </svg>`;
 }
 
+export function getCultistSVG() {
+    return `<svg class="floating-cultist" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Cape flottante (arrière) -->
+                <g class="cape-back">
+                    <path d="M 60 100 Q 50 150 55 220 Q 100 240 145 220 Q 150 150 140 100" fill="#1a1a2e" stroke="#0f0f1a" stroke-width="1.5" opacity="0.9"/>
+                    
+                    <!-- Plis de la cape -->
+                    <path d="M 75 120 Q 70 160 75 220" fill="none" stroke="#2d2d4a" stroke-width="1" opacity="0.6"/>
+                    <path d="M 100 100 Q 95 160 100 220" fill="none" stroke="#2d2d4a" stroke-width="1" opacity="0.6"/>
+                    <path d="M 125 120 Q 130 160 125 220" fill="none" stroke="#2d2d4a" stroke-width="1" opacity="0.6"/>
+                </g>
+                
+                <!-- Cape flottante (avant) - avec animation de flottement -->
+                <g class="cape-wave">
+                    <path d="M 65 110 Q 55 160 60 220 Q 100 235 140 220 Q 145 160 135 110" fill="#0d0d1a" stroke="#1a1a2e" stroke-width="1.5" opacity="0.95"/>
+                </g>
+                
+                <!-- Bordure dorée de la cape -->
+                <path class="cape-wave" d="M 60 100 Q 50 150 55 220 Q 100 240 145 220 Q 150 150 140 100" fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.4"/>
+                
+                <!-- Corps du cultiste (rectangle sombre) -->
+                <rect x="80" y="140" width="40" height="50" fill="#1a1a2e" stroke="#0f0f1a" stroke-width="1"/>
+                
+                <!-- Capuche - cercle dark -->
+                <circle cx="100" cy="120" r="18" fill="#0f0f1a" stroke="#1a1a2e" stroke-width="1.5"/>
+                
+                <!-- Zone du visage (caché par l'ombre) -->
+                <circle cx="100" cy="120" r="15" fill="#000" opacity="0.8"/>
+                
+                <!-- Yeux mystérieux luisant dans l'ombre -->
+                <circle cx="96" cy="118" r="1.5" fill="#a855f7" opacity="0.9"/>
+                <circle cx="104" cy="118" r="1.5" fill="#a855f7" opacity="0.9"/>
+                
+                <!-- Lueur mystérieuse autour des yeux -->
+                <circle cx="96" cy="118" r="3.5" fill="#a855f7" opacity="0.2"/>
+                <circle cx="104" cy="118" r="3.5" fill="#a855f7" opacity="0.2"/>
+                
+                <!-- Mains gantées -->
+                <circle cx="78" cy="155" r="4" fill="#1a1a2e" stroke="#8b7355" stroke-width="1"/>
+                <circle cx="122" cy="155" r="4" fill="#1a1a2e" stroke="#8b7355" stroke-width="1"/>
+                
+                <!-- Aura mystérieuse autour du cultiste -->
+                <circle cx="100" cy="150" r="45" fill="#a855f7" opacity="0.08" filter="url(#auraGlow)"/>
+                
+                <!-- Particules mystérieuses flottantes -->
+                <circle class="mystic-particle" cx="85" cy="130" r="1" fill="#ec489b" opacity="0.6"/>
+                <circle class="mystic-particle particle-2" cx="115" cy="145" r="0.8" fill="#a855f7" opacity="0.5"/>
+                <circle class="mystic-particle particle-3" cx="90" cy="175" r="0.6" fill="#ec489b" opacity="0.4"/>
+                
+                <!-- Ombre portée -->
+                <ellipse cx="100" cy="195" rx="35" ry="10" fill="#000" opacity="0.25"/>
+                
+                <!-- Effet de defs pour l'aura -->
+                <defs>
+                    <filter id="auraGlow">
+                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
@@ -141,6 +206,8 @@ export function getDecorationSVG(type) {
         return getLetterSVG();
     } else if (type === 'matchbox') {
         return getMatchboxSVG();
+    } else if (type === 'cultist') {
+        return getCultistSVG();
     }
     return '';
 }

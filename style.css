@@ -232,6 +232,91 @@ body::before {
     }
 }
 
+/* Cultiste flottant et mystérieux */
+.floating-cultist {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-cultist 5s ease-in-out infinite;
+    filter: drop-shadow(0 15px 35px rgba(168, 85, 247, 0.4));
+}
+
+@keyframes float-cultist {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(1deg);
+    }
+}
+
+/* Cape qui ondule mystérieusement */
+.cape-wave {
+    animation: cape-wave-animation 2.5s ease-in-out infinite;
+}
+
+@keyframes cape-wave-animation {
+    0%, 100% {
+        transform: translateX(0px);
+    }
+    25% {
+        transform: translateX(-3px);
+    }
+    50% {
+        transform: translateX(4px);
+    }
+    75% {
+        transform: translateX(-2px);
+    }
+}
+
+/* Cape arrière (légèrement décalée) */
+.cape-back {
+    animation: cape-back-wave 3s ease-in-out infinite;
+}
+
+@keyframes cape-back-wave {
+    0%, 100% {
+        transform: translateX(0px);
+    }
+    25% {
+        transform: translateX(2px);
+    }
+    50% {
+        transform: translateX(-3px);
+    }
+    75% {
+        transform: translateX(1px);
+    }
+}
+
+/* Particules mystérieuses flottantes */
+.mystic-particle {
+    animation: mystic-float 4s ease-in-out infinite;
+}
+
+.particle-2 {
+    animation-delay: 1s;
+    animation-duration: 5s;
+}
+
+.particle-3 {
+    animation-delay: 2s;
+    animation-duration: 4.5s;
+}
+
+@keyframes mystic-float {
+    0%, 100% {
+        opacity: 0.4;
+        transform: translateY(0px) translateX(0px);
+    }
+    50% {
+        opacity: 0.8;
+        transform: translateY(-15px) translateX(5px);
+    }
+}
+
 /* Animation des flammes */
 .flame {
     animation: flame-flicker 2s ease-in-out infinite;
