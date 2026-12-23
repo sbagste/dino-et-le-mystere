@@ -1,9 +1,10 @@
 import { chapitre1 } from './chapters/chapitre1.js';
 import { chapitre2 } from './chapters/chapitre2.js';
 import { chapitre3 } from './chapters/chapitre3.js';
+import { chapitre4 } from './chapters/chapitre4.js';
 import { getDecorationSVG } from './chapters/decorations.js';
 
-const chapters = [chapitre1, chapitre2, chapitre3];
+const chapters = [chapitre1, chapitre2, chapitre3, chapitre4];
 
 let currentChapter = 1;
 const totalChapters = chapters.length;

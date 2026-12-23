@@ -193,6 +193,45 @@ body::before {
     }
 }
 
+/* Boîte d'allumettes flottante et mystérieuse */
+.floating-matchbox {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-matchbox 4s ease-in-out infinite;
+    filter: drop-shadow(0 10px 25px rgba(236, 72, 153, 0.2));
+}
+
+@keyframes float-matchbox {
+    0%, 100% {
+        transform: translateY(0px) rotate(-3deg);
+    }
+    50% {
+        transform: translateY(-18px) rotate(2deg);
+    }
+}
+
+/* Partie coulissante de la boîte d'allumettes */
+.matchbox-slide {
+    animation: matchbox-slide-animation 3.5s ease-in-out infinite;
+}
+
+@keyframes matchbox-slide-animation {
+    0%, 100% {
+        transform: translateX(0px);
+    }
+    25% {
+        transform: translateX(15px);
+    }
+    50% {
+        transform: translateX(25px);
+    }
+    75% {
+        transform: translateX(10px);
+    }
+}
+
 /* Animation des flammes */
 .flame {
     animation: flame-flicker 2s ease-in-out infinite;

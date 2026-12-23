@@ -89,6 +89,49 @@ export function getLetterSVG() {
             </svg>`;
 }
 
+export function getMatchboxSVG() {
+    return `<svg class="floating-matchbox" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Boîte d'allumettes - partie inférieure (fixe) -->
+                <rect x="45" y="130" width="110" height="80" rx="2" fill="#c41e3a" stroke="#8b1428" stroke-width="2"/>
+                
+                <!-- Étiquette sur la boîte -->
+                <rect x="50" y="140" width="100" height="45" fill="#f5deb3" stroke="#d4a574" stroke-width="0.5"/>
+                
+                <!-- Texte de l'étiquette -->
+                <text x="100" y="160" font-size="8" fill="#8b1428" text-anchor="middle" font-weight="bold">Conjuratum</text>
+                <text x="100" y="172" font-size="8" fill="#8b1428" text-anchor="middle" font-weight="bold">Trias</text>
+                <text x="100" y="184" font-size="7" fill="#8b1428" text-anchor="middle">Innocentum</text>
+                
+                <!-- Tirets de décoration -->
+                <line x1="55" y1="137" x2="145" y2="137" stroke="#8b1428" stroke-width="1" opacity="0.5"/>
+                <line x1="55" y1="193" x2="145" y2="193" stroke="#8b1428" stroke-width="1" opacity="0.5"/>
+                
+                <!-- Boîte d'allumettes - partie coulissante (animée) -->
+                <g class="matchbox-slide">
+                    <rect x="52" y="85" width="96" height="50" rx="1" fill="#c41e3a" stroke="#8b1428" stroke-width="2"/>
+                    
+                    <!-- Allumettes visibles à l'intérieur -->
+                    <line x1="65" y1="90" x2="65" y2="130" stroke="#f4d03f" stroke-width="2.5" opacity="0.9"/>
+                    <line x1="77" y1="90" x2="77" y2="128" stroke="#f4d03f" stroke-width="2.5" opacity="0.85"/>
+                    <line x1="89" y1="90" x2="89" y2="130" stroke="#f4d03f" stroke-width="2.5" opacity="0.9"/>
+                    <line x1="101" y1="90" x2="101" y2="128" stroke="#f4d03f" stroke-width="2.5" opacity="0.85"/>
+                    <line x1="113" y1="90" x2="113" y2="129" stroke="#f4d03f" stroke-width="2.5" opacity="0.9"/>
+                    <line x1="125" y1="90" x2="125" y2="127" stroke="#f4d03f" stroke-width="2.5" opacity="0.85"/>
+                    
+                    <!-- Têtes d'allumettes rouges -->
+                    <circle cx="65" cy="88" r="2.5" fill="#dc2626" opacity="0.95"/>
+                    <circle cx="77" cy="88" r="2.5" fill="#dc2626" opacity="0.9"/>
+                    <circle cx="89" cy="88" r="2.5" fill="#dc2626" opacity="0.95"/>
+                    <circle cx="101" cy="88" r="2.5" fill="#dc2626" opacity="0.9"/>
+                    <circle cx="113" cy="88" r="2.5" fill="#dc2626" opacity="0.95"/>
+                    <circle cx="125" cy="88" r="2.5" fill="#dc2626" opacity="0.9"/>
+                </g>
+                
+                <!-- Ombre portée -->
+                <ellipse cx="100" cy="215" rx="60" ry="8" fill="#000" opacity="0.2"/>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
@@ -96,6 +139,8 @@ export function getDecorationSVG(type) {
         return getPipeSVG();
     } else if (type === 'letter') {
         return getLetterSVG();
+    } else if (type === 'matchbox') {
+        return getMatchboxSVG();
     }
     return '';
 }
