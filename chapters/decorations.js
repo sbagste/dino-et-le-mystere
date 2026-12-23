@@ -197,6 +197,85 @@ export function getCultistSVG() {
             </svg>`;
 }
 
+export function getBraveDinoSVG() {
+    return `<svg class="floating-dino" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Ombre portée -->
+                <ellipse cx="100" cy="230" rx="50" ry="12" fill="#000" opacity="0.2"/>
+                
+                <!-- Corps du dinosaure -->
+                <ellipse cx="100" cy="140" rx="45" ry="38" fill="#4ade80" stroke="#22c55e" stroke-width="2"/>
+                
+                <!-- Dos arrondi -->
+                <path d="M 70 115 Q 60 95 70 70 Q 100 55 130 70 Q 140 95 130 115" fill="#4ade80" stroke="#22c55e" stroke-width="2"/>
+                
+                <!-- Petites épines dorsales mignons -->
+                <circle cx="80" cy="80" r="3" fill="#16a34a"/>
+                <circle cx="100" cy="65" r="3.5" fill="#16a34a"/>
+                <circle cx="120" cy="78" r="3" fill="#16a34a"/>
+                
+                <!-- Cou -->
+                <rect x="92" y="105" width="16" height="20" rx="8" fill="#4ade80" stroke="#22c55e" stroke-width="1.5"/>
+                
+                <!-- Tête - cercle kawaii -->
+                <circle cx="100" cy="90" r="22" fill="#4ade80" stroke="#22c55e" stroke-width="2"/>
+                
+                <!-- Museau arrondi -->
+                <ellipse cx="115" cy="95" rx="12" ry="10" fill="#5edc7e" stroke="#22c55e" stroke-width="1.5"/>
+                
+                <!-- Nez mignon -->
+                <circle cx="124" cy="95" r="2" fill="#000"/>
+                
+                <!-- Yeux grands et brillants (kawaii) -->
+                <circle cx="96" cy="85" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+                <circle cx="104" cy="85" r="5" fill="#fff" stroke="#000" stroke-width="1"/>
+                
+                <!-- Pupilles expressifs -->
+                <circle cx="96" cy="85" r="2.5" fill="#000"/>
+                <circle cx="104" cy="85" r="2.5" fill="#000"/>
+                
+                <!-- Petit reflet dans les yeux (mignon) -->
+                <circle cx="97" cy="83" r="1" fill="#fff"/>
+                <circle cx="105" cy="83" r="1" fill="#fff"/>
+                
+                <!-- Sourcils expressifs -->
+                <path d="M 92 80 Q 96 78 100 79" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M 100 79 Q 104 78 108 80" fill="none" stroke="#16a34a" stroke-width="1.5" stroke-linecap="round"/>
+                
+                <!-- Bouche souriante et courageuse -->
+                <path d="M 104 92 Q 110 98 112 94" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round"/>
+                
+                <!-- Petites dents mignons -->
+                <line x1="106" y1="94" x2="106" y2="96" stroke="#000" stroke-width="0.8"/>
+                <line x1="109" y1="95" x2="109" y2="97" stroke="#000" stroke-width="0.8"/>
+                
+                <!-- Pattes avant (petites et mignons) -->
+                <rect x="70" y="165" width="8" height="30" rx="4" fill="#4ade80" stroke="#22c55e" stroke-width="1.5"/>
+                <rect x="122" y="165" width="8" height="30" rx="4" fill="#4ade80" stroke="#22c55e" stroke-width="1.5"/>
+                
+                <!-- Petits pieds -->
+                <ellipse cx="74" cy="197" rx="6" ry="4" fill="#16a34a" stroke="#22c55e" stroke-width="1"/>
+                <ellipse cx="126" cy="197" rx="6" ry="4" fill="#16a34a" stroke="#22c55e" stroke-width="1"/>
+                
+                <!-- Queue courageuse pointant vers le haut -->
+                <g class="dino-tail">
+                    <path d="M 55 140 Q 35 120 30 90 Q 28 70 35 60" fill="none" stroke="#4ade80" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+                    <path d="M 55 140 Q 35 120 30 90 Q 28 70 35 60" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.6"/>
+                </g>
+                
+                <!-- Petit cœur de courage près du cœur -->
+                <g class="courage-heart" transform="translate(100, 130)">
+                    <path d="M 0 -2 L -2 0 L 0 2 L 2 0 Z" fill="#ec489b" opacity="0.8"/>
+                </g>
+                
+                <!-- Aura de courage (légère lueur jaune/vert) -->
+                <circle cx="100" cy="140" r="52" fill="#86efac" opacity="0.1"/>
+                
+                <!-- Lueur d'yeux courageux -->
+                <circle cx="96" cy="85" r="6" fill="#87ceeb" opacity="0.3"/>
+                <circle cx="104" cy="85" r="6" fill="#87ceeb" opacity="0.3"/>
+            </svg>`;
+}
+
 export function getDecorationSVG(type) {
     if (type === 'coffee') {
         return getCoffeeSVG();
@@ -208,6 +287,8 @@ export function getDecorationSVG(type) {
         return getMatchboxSVG();
     } else if (type === 'cultist') {
         return getCultistSVG();
+    } else if (type === 'brave-dino') {
+        return getBraveDinoSVG();
     }
     return '';
 }

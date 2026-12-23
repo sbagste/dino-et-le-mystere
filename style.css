@@ -317,6 +317,59 @@ body::before {
     }
 }
 
+/* Dinosaure courageux flottant */
+.floating-dino {
+    width: 200px;
+    height: 300px;
+    position: relative;
+    z-index: 5;
+    animation: float-dino 3.5s ease-in-out infinite;
+    filter: drop-shadow(0 10px 20px rgba(74, 222, 128, 0.3));
+}
+
+@keyframes float-dino {
+    0%, 100% {
+        transform: translateY(0px) rotate(-2deg);
+    }
+    50% {
+        transform: translateY(-18px) rotate(2deg);
+    }
+}
+
+/* Queue du dinosaure qui s'agite courageusement */
+.dino-tail {
+    animation: dino-tail-wag 1.5s ease-in-out infinite;
+    transform-origin: 55px 140px;
+}
+
+@keyframes dino-tail-wag {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(8deg);
+    }
+    75% {
+        transform: rotate(-6deg);
+    }
+}
+
+/* Petit cœur de courage qui bat */
+.courage-heart {
+    animation: courage-beat 1.2s ease-in-out infinite;
+}
+
+@keyframes courage-beat {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.3);
+        opacity: 1;
+    }
+}
+
 /* Animation des flammes */
 .flame {
     animation: flame-flicker 2s ease-in-out infinite;
